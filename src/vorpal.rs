@@ -16,10 +16,10 @@ use vorpal_artifacts::{
         opencode::Opencode, openjdk::Openjdk, pi::Pi, pkg_config::PkgConfig, readline::Readline,
         ripgrep::Ripgrep, rumdl::Rumdl, sccache::Sccache, sesh::Sesh, skopeo::Skopeo,
         sqlite3::Sqlite3, starship::Starship, talosctl::Talosctl, terraform::Terraform,
-        terraform_ls::TerraformLs, tmux::Tmux, tree_sitter::TreeSitter, ttyd::Ttyd,
-        typescript::Typescript, typescript_language_server::TypescriptLanguageServer, umoci::Umoci,
-        uv::Uv, vhs::Vhs, virtctl::Virtctl,
-        vscode_langservers_extracted::VscodeLangserversExtracted, x264::X264,
+        terraform_docs::TerraformDocs, terraform_ls::TerraformLs, tmux::Tmux,
+        tree_sitter::TreeSitter, ttyd::Ttyd, typescript::Typescript,
+        typescript_language_server::TypescriptLanguageServer, umoci::Umoci, uv::Uv, vhs::Vhs,
+        virtctl::Virtctl, vscode_langservers_extracted::VscodeLangserversExtracted, x264::X264,
         yaml_language_server::YamlLanguageServer, yq::Yq, zoxide::Zoxide, zsh::Zsh,
     },
     ProjectEnvironment, DEFAULT_SYSTEMS,
@@ -104,6 +104,7 @@ async fn main() -> Result<()> {
     Starship::new().build(context).await?;
     Talosctl::new().build(context).await?;
     Terraform::new().build(context).await?;
+    TerraformDocs::new().build(context).await?;
     TerraformLs::new().build(context).await?;
     Tmux::new().build(context).await?;
     TreeSitter::new().build(context).await?;
