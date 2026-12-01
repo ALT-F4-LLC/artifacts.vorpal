@@ -4794,6 +4794,14 @@ platform = "x86_64-linux"
 
 [[sources]]
 name = "terraform-docs"
+path = "https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-darwin-arm64.tar.gz"
+includes = []
+excludes = []
+digest = "2dd21e68ae741c5bc75e1c1609a86f55401c4225b4f5ff49443d63c51fe75cd1"
+platform = "aarch64-darwin"
+
+[[sources]]
+name = "terraform-docs"
 path = "https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-linux-arm64.tar.gz"
 includes = []
 excludes = []
