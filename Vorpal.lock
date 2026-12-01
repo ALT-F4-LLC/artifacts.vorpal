@@ -4793,6 +4793,14 @@ digest = "b4a4bd942ba8007adc5261c7611dca53cc5b5e10f9bbb334a6ec8b1645f13bd0"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "terraform-docs"
+path = "https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-linux-amd64.tar.gz"
+includes = []
+excludes = []
+digest = "f9ceffaf47aa695a44523c57baa2a07e420b0e7e3e0bf64bf94b959b152f7de0"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "terraform-ls"
 path = "https://releases.hashicorp.com/terraform-ls/0.38.7/terraform-ls_0.38.7_darwin_amd64.zip"
 includes = []
