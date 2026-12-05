@@ -13,7 +13,7 @@ use vorpal_artifacts::{
         libuv::Libuv, libwebsockets::Libwebsockets, lima::Lima,
         lua_language_server::LuaLanguageServer, mbedtls::Mbedtls, ncurses::Ncurses, neovim::Neovim,
         nginx::Nginx, nnn::Nnn, npth::Npth, op::Op, openapi_generator_cli::OpenapiGeneratorCli,
-        opencode::Opencode, openjdk::Openjdk, pi::Pi, pkg_config::PkgConfig, readline::Readline,
+        opencode::Opencode, openjdk::Openjdk, pi::Pi, pinentry::Pinentry, pkg_config::PkgConfig, readline::Readline,
         ripgrep::Ripgrep, rumdl::Rumdl, sccache::Sccache, sesh::Sesh, skopeo::Skopeo,
         sqlite3::Sqlite3, starship::Starship, talosctl::Talosctl, terraform::Terraform,
         terraform_docs::TerraformDocs, terraform_ls::TerraformLs, tmux::Tmux,
@@ -93,6 +93,7 @@ async fn main() -> Result<()> {
     Opencode::new().build(context).await?;
     Openjdk::new().build(context).await?;
     Pi::new().build(context).await?;
+    Pinentry::new().build(context).await?;
     PkgConfig::new().build(context).await?;
     Readline::new().build(context).await?;
     Ripgrep::new().build(context).await?;
