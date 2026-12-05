@@ -1,30 +1,39 @@
 use anyhow::Result;
 use vorpal_artifacts::{
     artifact::{
-        abtop::Abtop, agento11y::Agento11y, argocd::Argocd, awscli2::Awscli2, azure_cli::AzureCli,
-        bash_language_server::BashLanguageServer, bat::Bat, beads::Beads, bottom::Bottom,
-        cmake::Cmake, crane::Crane, cue::Cue, delta::Delta, direnv::Direnv,
+        abtop::Abtop, agento11y::Agento11y, alacritty::Alacritty, argocd::Argocd, awscli2::Awscli2,
+        azure_cli::AzureCli, bash_language_server::BashLanguageServer, bat::Bat, beads::Beads,
+        bottom::Bottom, btop::Btop, cairo::Cairo, cmake::Cmake, crane::Crane, cue::Cue,
+        dejavu_fonts::DejavuFonts, delta::Delta, direnv::Direnv, discord::Discord,
         dockerfile_language_server::DockerfileLanguageServer, doppler::Doppler, eksctl::Eksctl,
-        fd::Fd, ffmpeg::Ffmpeg, fluxcd::Fluxcd, fzf::Fzf, gitleaks::Gitleaks, glow::Glow,
-        golangci_lint::GolangciLint, govulncheck::Govulncheck, gpg::Gpg, gum::Gum, helm::Helm,
-        herdr::Herdr, hunk::Hunk, jj::Jj, jq::Jq, json_c::JsonC, just::Just, k9s::K9s, kind::Kind,
-        kn::Kn, kubectl::Kubectl, kubeseal::Kubeseal, lazygit::Lazygit, libassuan::Libassuan,
-        libevent::Libevent, libgcrypt::Libgcrypt, libgpg_error::LibgpgError, libksba::Libksba,
-        libuv::Libuv, libwebsockets::Libwebsockets, lima::Lima,
-        lua_language_server::LuaLanguageServer, mbedtls::Mbedtls, ncurses::Ncurses, neovim::Neovim,
-        nginx::Nginx, nnn::Nnn, npth::Npth, op::Op, openapi_generator_cli::OpenapiGeneratorCli,
-        opencode::Opencode, openjdk::Openjdk, pi::Pi, pkg_config::PkgConfig, readline::Readline,
-        ripgrep::Ripgrep, rumdl::Rumdl, sccache::Sccache, sesh::Sesh, skopeo::Skopeo,
-        sqlite3::Sqlite3, starship::Starship, talosctl::Talosctl, terraform::Terraform,
-        terraform_docs::TerraformDocs, terraform_ls::TerraformLs, tmux::Tmux,
+        fd::Fd, ffmpeg::Ffmpeg, firefox::Firefox, fluxcd::Fluxcd, fontconfig::Fontconfig,
+        freetype::Freetype, fribidi::Fribidi, fzf::Fzf, gitleaks::Gitleaks, glib::Glib, glow::Glow,
+        golangci_lint::GolangciLint, govulncheck::Govulncheck, gpg::Gpg, gum::Gum,
+        harfbuzz::Harfbuzz, helm::Helm, herdr::Herdr, htop::Htop, hunk::Hunk, jj::Jj, jq::Jq,
+        json_c::JsonC, just::Just, k9s::K9s, kind::Kind, kn::Kn, kubectl::Kubectl,
+        kubeseal::Kubeseal, lazygit::Lazygit, less::Less, libassuan::Libassuan,
+        libdisplay_info::LibdisplayInfo, libevdev::Libevdev, libevent::Libevent,
+        libgcrypt::Libgcrypt, libgpg_error::LibgpgError, libinput::Libinput, libksba::Libksba,
+        libpng::Libpng, libuv::Libuv, libwebsockets::Libwebsockets, libxkbcommon::Libxkbcommon,
+        lima::Lima, lua_language_server::LuaLanguageServer, mbedtls::Mbedtls, mtdev::Mtdev,
+        ncurses::Ncurses, neovim::Neovim, nginx::Nginx, niri::Niri, nnn::Nnn, npth::Npth, op::Op,
+        openapi_generator_cli::OpenapiGeneratorCli, opencode::Opencode, openjdk::Openjdk,
+        pango::Pango, pcre2::Pcre2, pi::Pi, pixman::Pixman, pkg_config::PkgConfig,
+        readline::Readline, ripgrep::Ripgrep, rumdl::Rumdl, sccache::Sccache, seatd::Seatd,
+        sesh::Sesh, skopeo::Skopeo, sqlite3::Sqlite3, starship::Starship, talosctl::Talosctl,
+        terraform::Terraform, terraform_docs::TerraformDocs, terraform_ls::TerraformLs, tmux::Tmux,
         tree_sitter::TreeSitter, ttyd::Ttyd, typescript::Typescript,
         typescript_language_server::TypescriptLanguageServer, umoci::Umoci, uv::Uv, vhs::Vhs,
-        virtctl::Virtctl, vscode_langservers_extracted::VscodeLangserversExtracted, x264::X264,
-        yaml_language_server::YamlLanguageServer, yq::Yq, zoxide::Zoxide, zsh::Zsh,
+        virtctl::Virtctl, vscode::Vscode, vscode_langservers_extracted::VscodeLangserversExtracted,
+        x264::X264, xkeyboard_config::XkeyboardConfig, yaml_language_server::YamlLanguageServer,
+        yq::Yq, zoxide::Zoxide, zsh::Zsh,
     },
     ProjectEnvironment, DEFAULT_SYSTEMS,
 };
-use vorpal_sdk::context::get_context;
+use vorpal_sdk::{
+    api::artifact::ArtifactSystem::{Aarch64Linux, X8664Linux},
+    context::get_context,
+};
 
 #[tokio::main]
 async fn main() -> Result<()> {
@@ -52,6 +61,7 @@ async fn main() -> Result<()> {
     Eksctl::new().build(context).await?;
     Fd::new().build(context).await?;
     Ffmpeg::new().build(context).await?;
+    Firefox::new().build(context).await?;
     Fluxcd::new().build(context).await?;
     Fzf::new().build(context).await?;
     Gitleaks::new().build(context).await?;
@@ -62,6 +72,7 @@ async fn main() -> Result<()> {
     Gum::new().build(context).await?;
     Helm::new().build(context).await?;
     Herdr::new().build(context).await?;
+    Htop::new().build(context).await?;
     Hunk::new().build(context).await?;
     Jj::new().build(context).await?;
     Jq::new().build(context).await?;
@@ -73,6 +84,7 @@ async fn main() -> Result<()> {
     Kubectl::new().build(context).await?;
     Kubeseal::new().build(context).await?;
     Lazygit::new().build(context).await?;
+    Less::new().build(context).await?;
     Libassuan::new().build(context).await?;
     Libevent::new().build(context).await?;
     Libgcrypt::new().build(context).await?;
@@ -115,12 +127,42 @@ async fn main() -> Result<()> {
     Uv::new().build(context).await?;
     Vhs::new().build(context).await?;
     Virtctl::new().build(context).await?;
+    Vscode::new().build(context).await?;
     VscodeLangserversExtracted::new().build(context).await?;
     X264::new().build(context).await?;
     YamlLanguageServer::new().build(context).await?;
     Yq::new().build(context).await?;
     Zoxide::new().build(context).await?;
     Zsh::new().build(context).await?;
+
+    if matches!(context.get_system(), Aarch64Linux | X8664Linux) {
+        Alacritty::new().build(context).await?;
+        Btop::new().build(context).await?;
+        Cairo::new().build(context).await?;
+        DejavuFonts::new().build(context).await?;
+
+        if matches!(context.get_system(), X8664Linux) {
+            Discord::new().build(context).await?;
+        }
+
+        Fontconfig::new().build(context).await?;
+        Freetype::new().build(context).await?;
+        Fribidi::new().build(context).await?;
+        Glib::new().build(context).await?;
+        Harfbuzz::new().build(context).await?;
+        LibdisplayInfo::new().build(context).await?;
+        Libevdev::new().build(context).await?;
+        Libinput::new().build(context).await?;
+        Libpng::new().build(context).await?;
+        Libxkbcommon::new().build(context).await?;
+        Mtdev::new().build(context).await?;
+        Niri::new().build(context).await?;
+        Pango::new().build(context).await?;
+        Pcre2::new().build(context).await?;
+        Pixman::new().build(context).await?;
+        Seatd::new().build(context).await?;
+        XkeyboardConfig::new().build(context).await?;
+    }
 
     // Development Environment
 
