@@ -24,6 +24,9 @@ impl Ncurses {
         let step_script = formatdoc! {"
             mkdir -pv \"$VORPAL_OUTPUT\"
             pushd ./source/{name}/{name}-{version}
+            # Bake an rpath into the shared libraries so transitive consumers
+            # (e.g. libtinfow's own dependencies) resolve without LD_LIBRARY_PATH.
+            export LDFLAGS=\"-Wl,-rpath,$VORPAL_OUTPUT/lib\"
             ./configure \
                 --enable-pc-files \
                 --prefix=\"$VORPAL_OUTPUT\" \
