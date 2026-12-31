@@ -65,6 +65,14 @@ digest = "c65d13ec0a2477b76027c2bb9f6f28dafffab41209a87911baee36c66876a297"
 platform = "aarch64-linux"
 
 [[sources]]
+name = "alacritty"
+path = "https://github.com/alacritty/alacritty/archive/refs/tags/v0.17.0.tar.gz"
+includes = []
+excludes = []
+digest = "8fa5f693735fd4cf5c77c155e7d9aafc05de14e6362e9f2e0b65c1bb9652577c"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "argocd"
 path = "https://github.com/argoproj/argo-cd/releases/download/v3.2.3/argocd-darwin-amd64"
 includes = []
@@ -1593,6 +1601,14 @@ digest = "d3c19c1c1677f5d15ddf819b568ae045272410233d5abf96f3acc73d05a6989c"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "cairo"
+path = "https://www.cairographics.org/releases/cairo-1.18.4.tar.xz"
+includes = []
+excludes = []
+digest = "163d9f0f7cd329425d855dd165e9a6d97542d1dec8208a7508f8dd3cf46c5a14"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "cargo"
 path = "https://sdk.vorpal.build/source/cargo-1.100.0-aarch64-apple-darwin.tar.gz"
 includes = []
@@ -1854,6 +1870,14 @@ path = "https://sdk.vorpal.build/source/cacert-1776122862.pem"
 includes = []
 excludes = []
 digest = "2f4bfe5eb47cf2325d70469a0488a20d0b451d622c5b4bbf02935c5661d9de36"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "dejavu-fonts"
+path = "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.tar.bz2"
+includes = []
+excludes = []
+digest = "c9b93bc20fc379e9086182728952832af63601b6f84a81f6b61c96687b0412d2"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -2329,6 +2353,14 @@ digest = "6de5b4af5bcd75b57029f8ae66ab6ed3068b53ed3e599467651b93326439af9c"
 platform = "aarch64-darwin"
 
 [[sources]]
+name = "expat"
+path = "https://github.com/libexpat/libexpat/releases/download/R_2_7_3/expat-2.7.3.tar.xz"
+includes = []
+excludes = []
+digest = "a18fd12256f1d4b06a3f2fc4c1c3d5e5c925792306d2df6c12237357c1df07f5"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "fd"
 path = "https://github.com/sharkdp/fd/releases/download/v10.2.0/fd-v10.2.0-aarch64-apple-darwin.tar.gz"
 includes = []
@@ -2425,6 +2457,14 @@ digest = "242f804d87a5036bb0fab99966227dc61e853e5a67e1b10c3cc45681c792657e"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "flex"
+path = "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz"
+includes = []
+excludes = []
+digest = "8008325ebd8edd480c19c9002bdb38de03a308fa94eeb2d65f4e5e0050b486e8"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "fluxcd"
 path = "https://github.com/fluxcd/flux2/releases/download/v2.7.5/flux_2.7.5_darwin_amd64.tar.gz"
 includes = []
@@ -2454,6 +2494,30 @@ path = "https://github.com/fluxcd/flux2/releases/download/v2.7.5/flux_2.7.5_linu
 includes = []
 excludes = []
 digest = "f3e1e375e03e68a70f1ca70fe30977a65ebb9778f11748d668e8457a9d329053"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "fontconfig"
+path = "https://www.freedesktop.org/software/fontconfig/release/fontconfig-2.16.0.tar.xz"
+includes = []
+excludes = []
+digest = "38921dcce8d1b5a736dc14baf9f12e300150b0f72ce1d039b70011a32e988f60"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "freetype"
+path = "https://download.savannah.gnu.org/releases/freetype/freetype-2.13.3.tar.xz"
+includes = []
+excludes = []
+digest = "f11c0d94cd3847aff523bcc199b78d087e774012e7ac2aabf9786be5bcbb25b0"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "fribidi"
+path = "https://github.com/fribidi/fribidi/releases/download/v1.0.16/fribidi-1.0.16.tar.xz"
+includes = []
+excludes = []
+digest = "d6f30f84ed1b55ccba1f72ccf4fa8909fe34a8d5d9f22a9272e2fcef1b627659"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -2599,6 +2663,14 @@ includes = []
 excludes = []
 digest = "a68aa6f700c45b2643ade305352cd54b87bb3beff929961a9481d2dbfe1f9ec9"
 platform = "aarch64-linux"
+
+[[sources]]
+name = "glib"
+path = "https://download.gnome.org/sources/glib/2.84/glib-2.84.2.tar.xz"
+includes = []
+excludes = []
+digest = "f5e38104f4fd0c767f8c091d5540f5fd9afa5ef1b9ef471a71e2bc9d44fdf2b7"
+platform = "x86_64-linux"
 
 [[sources]]
 name = "glibc"
@@ -2777,6 +2849,14 @@ digest = "ebdf9b0c5a2c603d942fc89b86ec223287990f86f23a735066b7290a50ba9fc3"
 platform = "x86_64-darwin"
 
 [[sources]]
+name = "gperf"
+path = "https://mirrors.kernel.org/gnu/gperf/gperf-3.3.tar.gz"
+includes = []
+excludes = []
+digest = "ba990714c4865575c397b3ca6dc2d30a63eeae7f3eff1c6780a1f343e8a27ade"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "gpg"
 path = "https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.16.tar.bz2"
 includes = []
@@ -2870,6 +2950,14 @@ path = "https://sdk.vorpal.build/source/gzip-1.14.tar.gz"
 includes = []
 excludes = []
 digest = "82c708cb0f1ae98c1bcd38edb744ece2cc13cbbd65379a11ff030f86a140ce3d"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "harfbuzz"
+path = "https://github.com/harfbuzz/harfbuzz/releases/download/11.0.1/harfbuzz-11.0.1.tar.xz"
+includes = []
+excludes = []
+digest = "c72589ad25c6806bc52c8fb72222ac9d969f35deed132335bffeb5afdb3a46b5"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -2975,6 +3063,22 @@ includes = []
 excludes = []
 digest = "f8084c1ec547efc15c26196e9d86e3704f93c4c2380110f45a946a8c094794aa"
 platform = "aarch64-linux"
+
+[[sources]]
+name = "hwdata"
+path = "https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.394.tar.gz"
+includes = []
+excludes = []
+digest = "9f6701063700969cdabc9aa787e426ea3a6c73332d8d9ef05da401a4aa42a432"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "jinja2"
+path = "https://files.pythonhosted.org/packages/source/j/jinja2/jinja2-3.1.6.tar.gz"
+includes = []
+excludes = []
+digest = "fd7b5e724fadc91f5f4a25cbd8268fa8ed7bbefc8d45af4765b7c7929d597faf"
+platform = "x86_64-linux"
 
 [[sources]]
 name = "jj"
@@ -3337,6 +3441,38 @@ digest = "b2263b91ed3e1d3d4db7fd09c2eb756b25d2af7e12928871846f14191425dd15"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "libcap"
+path = "https://mirrors.edge.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-2.76.tar.xz"
+includes = []
+excludes = []
+digest = "035dd35db8d4633f5c87437297248feb7f6bf3bb69c9dc1e5d966e5d87a2b23f"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libdisplay-info"
+path = "https://gitlab.freedesktop.org/emersion/libdisplay-info/-/releases/0.3.0/downloads/libdisplay-info-0.3.0.tar.xz"
+includes = []
+excludes = []
+digest = "ad3717b96ce2a92c164233eb6d34314cfa13eb2974488a4d5b6f042d4f92359d"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libdrm"
+path = "https://dri.freedesktop.org/libdrm/libdrm-2.4.125.tar.xz"
+includes = []
+excludes = []
+digest = "c8ee13d85a76e4c94cbd008583730a92d39fac10f61bc121a4052ee254f71bdb"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libevdev"
+path = "https://www.freedesktop.org/software/libevdev/libevdev-1.13.4.tar.xz"
+includes = []
+excludes = []
+digest = "f92a95636eecf70e7d53e3a584952dd5ad52c52a450064be8df37c805036787a"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "libevent"
 path = "https://github.com/libevent/libevent/releases/download/release-2.1.12-stable/libevent-2.1.12-stable.tar.gz"
 includes = []
@@ -3366,6 +3502,14 @@ path = "https://github.com/libevent/libevent/releases/download/release-2.1.12-st
 includes = []
 excludes = []
 digest = "22fdbe5a18db114046227ccde47cc8fbe11fa9ee2170b235f949275a161853ee"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libffi"
+path = "https://github.com/libffi/libffi/releases/download/v3.4.8/libffi-3.4.8.tar.gz"
+includes = []
+excludes = []
+digest = "592c0855d38c1f3eb67b1169902d2eb4acffb945c882877e3fb073628a576db9"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -3449,6 +3593,14 @@ digest = "a5a46eb63af153ca526f17133b2f5be09bc434b7cdc25f924a2580b879ab9b9c"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "libinput"
+path = "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.28.1/libinput-1.28.1.tar.gz"
+includes = []
+excludes = []
+digest = "a1769f15e041a50146a81880af8fb92fda322a3062950049c873bb0a353850fe"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "libksba"
 path = "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.6.7.tar.bz2"
 includes = []
@@ -3478,6 +3630,14 @@ path = "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.6.7.tar.bz2"
 includes = []
 excludes = []
 digest = "d4392077dde893b704c72b6b37dbfc4abfad36032e0dfd2066edb22b27183b10"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libpng"
+path = "https://github.com/pnggroup/libpng/archive/refs/tags/v1.6.47.tar.gz"
+includes = []
+excludes = []
+digest = "aab52e81c69143442c8d67bc4f39a73f6502b14fcdf2f6fc32326b9ee8a791a8"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -3574,6 +3734,22 @@ path = "https://github.com/warmcat/libwebsockets/archive/refs/tags/v4.5.2.tar.gz
 includes = []
 excludes = []
 digest = "61c0a1af5787ca0bb73cbb51d15e4aabd083ab93b17bb3a2159aac31038a515a"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libxcrypt"
+path = "https://github.com/besser82/libxcrypt/releases/download/v4.4.38/libxcrypt-4.4.38.tar.xz"
+includes = []
+excludes = []
+digest = "e3aef0dc50333ef7dfc3bf2a850c0d20a8e20beda33aaa2b8d3586f35daada87"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "libxkbcommon"
+path = "https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-1.8.1.tar.gz"
+includes = []
+excludes = []
+digest = "1dcfc89c80e1f4d929cef63c6859f88c6ec3cb4a55b262fb8acf3297cb2a43b7"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -3689,6 +3865,22 @@ digest = "8dfe7b0e51b3e190cd75e046880855ac1be76cf36961e5cfcc82bfa91b2c3ba8"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "mako"
+path = "https://files.pythonhosted.org/packages/source/M/Mako/mako-1.3.10.tar.gz"
+includes = []
+excludes = []
+digest = "721ba00759798e38d5c6d93bb3a6fc88323b573fee2bd4ef0db1eb8ba04b3466"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "markupsafe"
+path = "https://files.pythonhosted.org/packages/source/M/MarkupSafe/markupsafe-3.0.3.tar.gz"
+includes = []
+excludes = []
+digest = "3c796bff3a16d5fc4108e62a7ae58052fe8ce96aa20c8e9785d2b4c27b693e75"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "mbedtls"
 path = "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-3.6.5/mbedtls-3.6.5.tar.bz2"
 includes = []
@@ -3721,6 +3913,22 @@ digest = "70e07a39da6c6bd8c4591ab5d4ecf5fa7d37c566697dbdb478f46934f8961138"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "mesa-stubs"
+path = "https://archive.mesa3d.org/mesa-25.0.7.tar.xz"
+includes = []
+excludes = []
+digest = "74390c355a2582e6f387fd963daa2fb69687e0c0b82437901eac9b413b5b6518"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "meson"
+path = "https://github.com/mesonbuild/meson/releases/download/1.9.1/meson-1.9.1.tar.gz"
+includes = []
+excludes = []
+digest = "b720a144ad506a6504f29ab6d79624a61c52424619b9fad9a50ab83d785c53d5"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "mpc"
 path = "https://sdk.vorpal.build/source/mpc-1.3.1.tar.gz"
 includes = []
@@ -3750,6 +3958,14 @@ path = "https://sdk.vorpal.build/source/mpfr-4.2.2.tar.xz"
 includes = []
 excludes = []
 digest = "837f1bf914eb615761136e6bcd2d49502865b18c0f0d18b4decb513355c4449b"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "mtdev"
+path = "https://bitmath.org/code/mtdev/mtdev-1.1.7.tar.bz2"
+includes = []
+excludes = []
+digest = "6f4031a75313468c480acb4d70ab866d767216ae2cdf40364134f1270372bc57"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -3846,6 +4062,30 @@ path = "https://github.com/nginx/nginx/archive/refs/tags/release-1.27.5.tar.gz"
 includes = []
 excludes = []
 digest = "35764d85e27eac8e8c9eebfe6c5a593224ef63fdd1f2ea0916bf8b4d2335acc0"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "ninja"
+path = "https://github.com/ninja-build/ninja/archive/refs/tags/v1.13.1.tar.gz"
+includes = []
+excludes = []
+digest = "5b2f1ba6a762a481ec0ba4296fb1961f8bb1444b098fe4fbcbe17d57d51bc64a"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "niri"
+path = "https://github.com/YaLTeR/niri/archive/refs/tags/v26.04.tar.gz"
+includes = []
+excludes = []
+digest = "5f5751634f6669103ca95a1f718e7d8364c3d4734744207d0cc96222e36914e2"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "niri-vendor"
+path = "https://github.com/YaLTeR/niri/releases/download/v26.04/niri-26.04-vendored-dependencies.tar.xz"
+includes = []
+excludes = []
+digest = "14c59648268beb0d209c98fb9599c357e6d0aa4b8fd7e1aa2455d24638f10c9d"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -4105,6 +4345,22 @@ digest = "c18db5dccbd9ee71d1454dbf275b508c1fa452b133f0e8e9812d6f8135c29362"
 platform = "x86_64-linux"
 
 [[sources]]
+name = "packaging"
+path = "https://files.pythonhosted.org/packages/source/p/packaging/packaging-24.2.tar.gz"
+includes = []
+excludes = []
+digest = "5eff2b0bdf2874894a08373b1cceb508577e5507d540bbf1e80d6935272c9920"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "pango"
+path = "https://download.gnome.org/sources/pango/1.56/pango-1.56.3.tar.xz"
+includes = []
+excludes = []
+digest = "6a18dcfe8e38f8bd1a6788295fbcead199f0a588d69955cb237adb3f0adb5e91"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "patch"
 path = "https://sdk.vorpal.build/source/patch-2.8.tar.gz"
 includes = []
@@ -4118,6 +4374,14 @@ path = "https://sdk.vorpal.build/source/patch-2.8.tar.gz"
 includes = []
 excludes = []
 digest = "a003cf376248ecf2dc3edbce55f672f7677ff95ef94dd7ce6fdcef8353ecde7c"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "pcre2"
+path = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.bz2"
+includes = []
+excludes = []
+digest = "858dd59126494ebecf034251640bcba6b45fa37d508dce15c5f84ae91c61a402"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -4175,6 +4439,14 @@ includes = []
 excludes = []
 digest = "4530e29ec072a2fd31ef627ba733acf29f412b7ad309ac3af50bc2524bbc893c"
 platform = "aarch64-darwin"
+
+[[sources]]
+name = "pixman"
+path = "https://www.cairographics.org/releases/pixman-0.44.2.tar.gz"
+includes = []
+excludes = []
+digest = "b40e4e39e16a190d5abf88aa42bd521006ac15dced31d3945cc662e88beec0ed"
+platform = "x86_64-linux"
 
 [[sources]]
 name = "pkg-config"
@@ -4254,6 +4526,14 @@ path = "https://sdk.vorpal.build/source/Python-3.13.7.tar.xz"
 includes = []
 excludes = []
 digest = "2118e11e9ee7b73a88e2fb7c9122455c314660de29beb4d4f15af2d21e15ec42"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "pyyaml"
+path = "https://files.pythonhosted.org/packages/source/p/pyyaml/pyyaml-6.0.2.tar.gz"
+includes = []
+excludes = []
+digest = "8f448fac9ff0e84fafc72a6bf494271bb756538f66b5e723045780b247a97722"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -4561,6 +4841,14 @@ digest = "ff96bdce12c010035baaae184427f2a604a9840ec81c29fec9202a77f2b1b285"
 platform = "aarch64-linux"
 
 [[sources]]
+name = "seatd"
+path = "https://github.com/kennylevinsen/seatd/archive/refs/tags/0.9.1.tar.gz"
+includes = []
+excludes = []
+digest = "6dd5bb7a29e8a2903584bace5beb1ec4ca2df4a0e8333a5474ee4d8f49ac811f"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "sed"
 path = "https://sdk.vorpal.build/source/sed-4.9.tar.gz"
 includes = []
@@ -4710,6 +4998,14 @@ path = "https://github.com/starship/starship/releases/download/v1.25.1/starship-
 includes = []
 excludes = []
 digest = "f445745e75d4daf601651b916c1471c2cf1b7ca232a415999451b320ed553715"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "systemd-libs"
+path = "https://github.com/systemd/systemd/archive/refs/tags/v258.2.tar.gz"
+includes = []
+excludes = []
+digest = "02ec01b7ab9d7064080aa1d367073ff1c12788b7ada93e27bf06c7c201b43217"
 platform = "x86_64-linux"
 
 [[sources]]
@@ -6225,6 +6521,22 @@ digest = "fc17196fc98070d02c9eabf5e523329e34ee4d0bcabcee521f22cdee5c2a0caa"
 platform = "x86_64-darwin"
 
 [[sources]]
+name = "wayland"
+path = "https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.24.0/downloads/wayland-1.24.0.tar.xz"
+includes = []
+excludes = []
+digest = "526d8c5ac798eac64c321f98381b0941b67313f0b69eb7e72e92131883f5d329"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "wayland-protocols"
+path = "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.45/downloads/wayland-protocols-1.45.tar.xz"
+includes = []
+excludes = []
+digest = "1182970358583b7d62af553fd41a7fb041147debd5e18d9d7730920735ff3c65"
+platform = "x86_64-linux"
+
+[[sources]]
 name = "x264"
 path = "https://download.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20191217-2245-stable.tar.bz2"
 includes = []
@@ -6254,6 +6566,14 @@ path = "https://download.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-
 includes = []
 excludes = []
 digest = "e9ffd69a8892266c0e5872036c6783683b494b3fcd34c5617ba8fe8666fb8efc"
+platform = "x86_64-linux"
+
+[[sources]]
+name = "xkeyboard-config"
+path = "https://xorg.freedesktop.org/archive/individual/data/xkeyboard-config/xkeyboard-config-2.44.tar.xz"
+includes = []
+excludes = []
+digest = "dda76ec88d385c0902d2084885013d37c4d650a021b5a89fd95920c476bf5af1"
 platform = "x86_64-linux"
 
 [[sources]]
